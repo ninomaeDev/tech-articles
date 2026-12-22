@@ -1,0 +1,7 @@
+node_modules
+.DS_Store
+# Qiita CLI が手元に置く、Qiita 側の記事の写し
+public/.remote
+# Qiita CLI の資格情報(ここには置かない決まり。念のため)
+credentials.json
+.env*

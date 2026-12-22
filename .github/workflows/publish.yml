@@ -1,0 +1,38 @@
+# Qiita CLI の公式の雛形(npx qiita init)をもとにしている。
+# 変えたのは2点: public/ が変わった push だけで動く / QIITA_TOKEN が未登録なら何もしない。
+name: Publish articles
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "public/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  publish_articles:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      HAS_QIITA_TOKEN: ${{ secrets.QIITA_TOKEN != '' }}
+    steps:
+      - name: QIITA_TOKEN が無ければ止める
+        if: env.HAS_QIITA_TOKEN != 'true'
+        run: echo "QIITA_TOKEN がリポジトリのシークレットに無いので、Qiita には出さない"
+      - uses: actions/checkout@v7
+        if: env.HAS_QIITA_TOKEN == 'true'
+        with:
+          fetch-depth: 0
+      - uses: increments/qiita-cli/actions/publish@v1
+        if: env.HAS_QIITA_TOKEN == 'true'
+        with:
+          qiita-token: ${{ secrets.QIITA_TOKEN }}
+          root: "."
