@@ -1,5 +1,5 @@
 ---
-title: ffmpegでPNGをmp4にするとChromeで赤が255,24,0にずれる
+title: 'ffmpegでPNGをmp4にするとChromeで赤が255,24,0にずれる'
 tags:
   - ffmpeg
   - H.264
@@ -7,11 +7,13 @@ tags:
   - Python
   - Chrome
 private: false
-updated_at: ''
-id: null
+updated_at: '2026-12-25T19:17:06+09:00'
+id: 57ec067321396ebea3cb
 organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 
 ![左の写真立てにある赤・緑・青の色紙が中央の機械を通り、右の動画の画面では赤がオレンジ寄りに、緑が暗めに映っている絵](https://raw.githubusercontent.com/ninomaeDev/tech-articles/main/qiita-images/ffmpeg-png-mp4-bt709-color-shift/hero.png)
