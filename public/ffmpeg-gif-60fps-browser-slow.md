@@ -1,17 +1,19 @@
 ---
-title: 'ffmpegで作った60fpsのGIFがChromeで遅い。1.0秒のはずが2.8秒'
+title: ffmpegで作った60fpsのGIFがChromeで遅い。1.0秒のはずが2.8秒
 tags:
   - ffmpeg
   - GIF
   - Python
-  - Pillow
+  - pillow
   - Chrome
 private: false
-updated_at: ''
-id: null
+updated_at: '2026-12-27T19:17:56+09:00'
+id: 86b68783c1eec48b9dd5
 organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 
 ![左の紙の束は軽やかにめくれ、右の束は紙におもりが付いて止まりかけている、2つのパラパラ漫画とストップウォッチの絵](https://raw.githubusercontent.com/ninomaeDev/tech-articles/main/qiita-images/ffmpeg-gif-60fps-browser-slow/hero.png)
