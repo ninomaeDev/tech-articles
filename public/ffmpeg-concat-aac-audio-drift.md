@@ -2,16 +2,18 @@
 title: ffmpegのconcatで音ズレする原因はAACの余り。2秒×10本で240ミリ秒遅れた
 tags:
   - ffmpeg
-  - AAC
+  - aac
   - Python
   - 動画編集
   - 音ズレ
 private: false
-updated_at: ''
-id: null
+updated_at: '2026-12-29T19:12:42+09:00'
+id: 7ec5c05037265db8bcba
 organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 
 ![上にすきまなくつながった映画フィルム、下につなぎ目ごとに白い紙片がはさまって右へはみ出した音の波形のテープが並ぶ絵](https://raw.githubusercontent.com/ninomaeDev/tech-articles/main/qiita-images/ffmpeg-concat-aac-audio-drift/hero.png)
